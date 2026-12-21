@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./trio.svg" />
+    <title>Trio</title>
+    <meta name="claude:search" content="A clickable prototype of Trio, an assistant that finds sales leads, drafts outreach emails and tracks deals. The viewer steps through onboarding, a chat with Trio, a project with an outreach plan, emails and a deals board. It looks like a web app inside a browser frame, with chapter tabs along the top." />
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search).get('theme');
+        var t = q;
+        if (!t) {
+          try { t = localStorage.getItem('trio-theme'); } catch (e) {}
+        }
+        if (t === 'dark' || /-dark$/.test(t || '')) document.documentElement.classList.add('dark');
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/research-RlZ9sG0r.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/research-B4-cH8Hf.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
